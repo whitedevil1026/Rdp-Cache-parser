@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rdp-cache-parser"
+version = "0.18.0"
+description = "Windows forensic tool for extracting and reconstructing RDP bitmap cache tiles"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.5.0",
+    "Pillow>=9.0.0",
+    "numpy>=1.21.0",
+]
+
+[project.optional-dependencies]
+# Default OCR engine — small pip wrapper; needs the Tesseract binary on PATH.
+ocr = ["pytesseract>=0.3.10"]
+# Optional higher-accuracy OCR engine (~500 MB model on first run).
+ocr-easyocr = ["easyocr>=1.7.0"]
+dev = ["pytest>=7.0", "pytest-qt"]
+
+[project.scripts]
+rdp-cache-parser     = "main:main"
+rdp-cache-parser-cli = "cli:main"
+
+[project.gui-scripts]
+rdp-cache-parser-gui = "main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["parsers*", "models*", "analysis*", "exporters*", "gui*", "ocr*"]
+
+# Include top-level modules referenced by [project.scripts] entry points
+[tool.setuptools]
+py-modules = ["main", "cli"]
+# Ship both the licence and the attribution NOTICE in built wheels/sdists.
+license-files = ["LICENSE", "NOTICE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

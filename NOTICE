@@ -1,0 +1,26 @@
+RDP Cache Parser
+Copyright (c) 2026 whitedevil1026
+
+This product was created by whitedevil1026.
+Project home: https://github.com/whitedevil1026/Rdp-Cache-parser
+
+Licensed under the Apache License, Version 2.0 (the "License").
+You may obtain a copy of the License in the accompanying LICENSE file
+or at http://www.apache.org/licenses/LICENSE-2.0
+
+------------------------------------------------------------------------
+ATTRIBUTION REQUIREMENT
+------------------------------------------------------------------------
+The software is free to use for everyone, including enterprises.
+
+However, under Section 4(d) of the Apache License 2.0, if you
+redistribute this software OR integrate any of its code or its
+reconstruction / edge-matching / OCR logic into your own tool or
+product, you MUST reproduce the attribution above ("RDP Cache Parser,
+Copyright (c) 2026 whitedevil1026") in at least one of:
+
+  * a NOTICE file distributed with your work, or
+  * your product's source or documentation, or
+  * an "about" / third-party-notices screen in your product.
+
+In short: use it freely, but credit the author.
