@@ -1,8 +1,8 @@
 RDP Cache Parser
-Copyright (c) 2026 whitedevil1026
+Copyright (c) 2026 Kotla Avinash
 
-This product was created by whitedevil1026.
-Project home: https://github.com/whitedevil1026/Rdp-Cache-parser
+This product was created by Kotla Avinash.
+Project home: https://github.com/KotlaAvinash/Rdp-Cache-parser
 
 Licensed under the Apache License, Version 2.0 (the "License").
 You may obtain a copy of the License in the accompanying LICENSE file
@@ -17,7 +17,7 @@ However, under Section 4(d) of the Apache License 2.0, if you
 redistribute this software OR integrate any of its code or its
 reconstruction / edge-matching / OCR logic into your own tool or
 product, you MUST reproduce the attribution above ("RDP Cache Parser,
-Copyright (c) 2026 whitedevil1026") in at least one of:
+Copyright (c) 2026 Kotla Avinash") in at least one of:
 
   * a NOTICE file distributed with your work, or
   * your product's source or documentation, or

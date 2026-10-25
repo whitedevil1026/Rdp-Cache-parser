@@ -220,8 +220,8 @@ Section 4(d) of the Apache License, if you redistribute it — or integrate its
 code or its reconstruction / edge-matching / OCR logic into your own tool —
 you **must keep the attribution** from the [NOTICE](NOTICE) file:
 
-> RDP Cache Parser — Copyright (c) 2026 whitedevil1026
-> https://github.com/whitedevil1026/Rdp-Cache-parser
+> RDP Cache Parser — Copyright (c) 2026 Kotla Avinash
+> https://github.com/KotlaAvinash/Rdp-Cache-parser
 
 In short: **use it freely, but credit the author.** Apache 2.0 also grants you
 an explicit patent license.
